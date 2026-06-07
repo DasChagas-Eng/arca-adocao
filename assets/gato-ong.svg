@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 430">
+  <rect width="500" height="430" fill="#fff"/>
+  <g fill="none" stroke="#000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M117 258c-47-39-64-93-55-157 4-29 40-31 47-3l24 105"/>
+    <path d="M383 258c47-39 64-93 55-157-4-29-40-31-47-3l-24 105"/>
+    <path d="M147 198c17-28 39-50 66-66 14-43 60-42 73 0 27 16 49 38 66 66"/>
+    <path d="M130 212l82 86h76l82-86"/>
+    <path d="M162 236l45 48"/>
+    <path d="M338 236l-45 48"/>
+    <path d="M168 311h164"/>
+    <path d="M168 312v45h164v-45"/>
+  </g>
+  <g fill="#000">
+    <circle cx="250" cy="120" r="27"/>
+    <path d="M197 166c-12 0-22 10-22 22 0 8 4 15 10 19l38 29-27 37c-9 12-6 29 6 38 12 8 29 5 37-7l15-22 16 22c8 12 25 15 37 7 12-9 15-26 6-38l-27-37 38-29c7-5 10-12 10-19 0-12-10-22-22-22-7 0-12 2-17 6l-41 31-41-31c-4-4-10-6-16-6z"/>
+  </g>
+  <text x="250" y="398" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="50" font-weight="800" fill="#ffdf57" stroke="#ffe77a" stroke-width="2">GATO ONG</text>
+</svg>

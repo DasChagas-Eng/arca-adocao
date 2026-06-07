@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARCA | Cadastrar Animal</title>
+    <link rel="stylesheet" href="css/style.css?v=8" />
+  </head>
+  <body data-cadastro-flow>
+    <div class="page">
+
+      <!-- ─── Cabeçalho ────────────────────────────────────── -->
+      <header class="site-header">
+        <a class="brand" href="index.html"><img src="assets/logo.png" alt="ARCA" /></a>
+        <button class="menu-button" type="button" data-menu aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav">
+          <a href="index.html">Início</a>
+          <a href="adocao.html">Adoção</a>
+          <a href="favoritos.html">Favoritos</a>
+          <a href="cadastro-animal.html" class="active">Doe um animal</a>
+          <a href="castracao.html">Castração</a>
+        </nav>
+        <div class="profile-area" data-profile-area></div>
+      </header>
+
+      <!-- ─── Stepper de progresso ─────────────────────────── -->
+      <div class="cad-stepper" data-stepper>
+        <div class="step-item" data-step-item="1">
+          <div class="step-circle">1</div>
+          <span class="step-label">Dados do Animal</span>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step-item" data-step-item="2">
+          <div class="step-circle">2</div>
+          <span class="step-label">Agendamento</span>
+        </div>
+        <div class="step-divider"></div>
+        <div class="step-item" data-step-item="3">
+          <div class="step-circle">3</div>
+          <span class="step-label">Confirmação</span>
+        </div>
+      </div>
+
+      <main>
+
+        <!-- ══════════════════════════════════════════════════
+             TELA 1 — Dados do Animal
+        ═══════════════════════════════════════════════════ -->
+        <section id="cad-screen-form" class="cad-screen active section-narrow">
+          <form class="form-shell" data-animal-form novalidate>
+            <div class="flow-card-head">
+              <div class="flow-card-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+              </div>
+              <div>
+                <h1>Cadastrar Animal</h1>
+                <p>Informe os dados do animal que você deseja entregar ao ARCA. Após cadastrar, você agendará a entrega presencial.</p>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <label class="field">
+                Nome do animal
+                <input name="name" placeholder="Ex: Bolinha" required />
+              </label>
+              <label class="field">
+                Espécie
+                <select name="species" required>
+                  <option value="">Selecione</option>
+                  <option>Cachorro</option>
+                  <option>Gato</option>
+                </select>
+              </label>
+              <label class="field">
+                Sexo
+                <select name="sex" required>
+                  <option value="">Selecione</option>
+                  <option>Macho</option>
+                  <option>Fêmea</option>
+                </select>
+              </label>
+              <label class="field">
+                Idade
+                <input name="age" placeholder="Ex: 3 anos" required />
+              </label>
+              <label class="field">
+                Porte
+                <select name="size" required>
+                  <option value="">Selecione</option>
+                  <option>Pequeno</option>
+                  <option>Médio</option>
+                  <option>Grande</option>
+                </select>
+              </label>
+              <label class="field">
+                Peso
+                <input name="weight" placeholder="Ex: 4kg" required />
+              </label>
+              <label class="field full">
+                Localização atual
+                <input name="location" placeholder="Serra, ES — Bairro" required />
+              </label>
+              <label class="field full" for="img-file-input">
+                Foto do animal <span class="field-optional">(opcional)</span>
+                <div class="img-upload-area" id="img-upload-area">
+                  <input type="file" name="image" id="img-file-input" accept="image/jpeg,image/png,image/webp,image/gif" />
+                  <div class="img-upload-placeholder" id="img-upload-placeholder">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="32" height="32"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    <p>Clique para selecionar uma foto</p>
+                    <span>JPG, PNG ou WEBP</span>
+                  </div>
+                  <div class="img-upload-preview" id="img-upload-preview" style="display:none;">
+                    <img id="img-preview-img" src="" alt="Prévia da foto" />
+                    <button type="button" class="img-upload-remove" id="img-remove-btn" aria-label="Remover foto">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </label>
+              <label class="field full">
+                Descrição
+                <textarea name="description" placeholder="Conte um pouco sobre o animal, comportamento, histórico..." required></textarea>
+              </label>
+            </div>
+
+            <div data-form-message></div>
+
+            <div class="form-actions">
+              <a class="btn btn-outline" href="adocao.html">Cancelar</a>
+              <button class="btn btn-primary" type="submit">
+                Próximo: Agendar Entrega
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- ══════════════════════════════════════════════════
+             TELA 2 — Agendamento de Entrega
+        ═══════════════════════════════════════════════════ -->
+        <section id="cad-screen-agenda" class="cad-screen schedule-section-main">
+
+          <div class="scheduling-title">
+            <h2>Agende a entrega</h2>
+            <p>Escolha o melhor dia e horário para trazer o animal à nossa sede</p>
+          </div>
+
+          <div class="cal-slots-row">
+
+            <!-- Calendário -->
+            <div class="cal-wrapper">
+              <div class="flow-cal-card">
+                <div class="cal-nav" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+                  <button style="background:none;border:none;cursor:pointer;padding:4px 8px;border-radius:4px;font-size:18px;color:var(--muted);" onclick="cadMudarMes(-1)" type="button" aria-label="Mês anterior">&#8249;</button>
+                  <span id="cad-month-label" style="font-size:13px;font-weight:600;color:var(--text);"></span>
+                  <button style="background:none;border:none;cursor:pointer;padding:4px 8px;border-radius:4px;font-size:18px;color:var(--muted);" onclick="cadMudarMes(1)" type="button" aria-label="Próximo mês">&#8250;</button>
+                </div>
+                <div class="cal-grid">
+                  <div class="cal-hdr">Dom</div>
+                  <div class="cal-hdr">Seg</div>
+                  <div class="cal-hdr">Ter</div>
+                  <div class="cal-hdr">Qua</div>
+                  <div class="cal-hdr">Qui</div>
+                  <div class="cal-hdr">Sex</div>
+                  <div class="cal-hdr">Sab</div>
+                </div>
+                <div id="cad-cal-days" class="cal-grid"></div>
+              </div>
+            </div>
+
+            <!-- Horários -->
+            <div class="slots-section">
+              <p>Horários disponíveis para
+                <strong><span id="cad-slot-date-label"></span></strong>:
+              </p>
+              <div class="slots-grid">
+                <button class="tslot" data-time="09:00" onclick="cadSelecionarHora(this)" type="button">09:00</button>
+                <button class="tslot" data-time="11:00" onclick="cadSelecionarHora(this)" type="button">11:00</button>
+                <button class="tslot" data-time="14:00" onclick="cadSelecionarHora(this)" type="button">14:00</button>
+                <button class="tslot" data-time="17:00" onclick="cadSelecionarHora(this)" type="button">17:00</button>
+              </div>
+            </div>
+
+          </div><!-- /cal-slots-row -->
+
+          <!-- Resumo da escolha -->
+          <div class="choice-box">
+            <p><strong>Sua escolha:</strong></p>
+            <p>Você está agendando para:
+              <strong><span id="cad-choice-datetime"></span></strong>.<br />
+              Endereço da ONG: Rua Exemplo, 123 &ndash; Sede Principal.
+            </p>
+          </div>
+
+          <div class="confirm-btn-row" style="display:flex;gap:12px;justify-content:center;margin-top:24px;">
+            <button class="btn btn-outline" type="button" onclick="_irParaTela('cad-screen-form')" style="font-size:15px;">
+              &#8592; Voltar
+            </button>
+            <button class="btn btn-primary" type="button" onclick="cadConfirmar()" style="font-size:15px;padding:12px 36px;">
+              Confirmar Agendamento
+            </button>
+          </div>
+
+        </section>
+
+        <!-- ══════════════════════════════════════════════════
+             TELA 3 — Confirmação
+        ═══════════════════════════════════════════════════ -->
+        <section id="cad-screen-confirm" class="cad-screen confirmation">
+
+          <div class="checkmark">
+            <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+
+          <h1>Tudo certo!</h1>
+          <p>
+            O animal foi cadastrado e a entrega foi agendada com sucesso.<br>
+            Te esperamos na nossa sede no dia combinado.
+          </p>
+
+          <div class="receipt-card">
+            <div class="receipt-grid">
+
+              <!-- Protocolo -->
+              <div class="receipt-cell receipt-cell-br">
+                <div class="rcell-label">
+                  <div class="rcell-icon">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2.5" stroke-linecap="round">
+                      <line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/>
+                      <line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/>
+                    </svg>
+                  </div>
+                  <span>Protocolo</span>
+                </div>
+                <p id="cad-confirm-protocolo"></p>
+              </div>
+
+              <!-- Animal -->
+              <div class="receipt-cell receipt-cell-b">
+                <div class="rcell-label">
+                  <div class="rcell-icon">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/>
+                      <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>
+                    </svg>
+                  </div>
+                  <span>Animal</span>
+                </div>
+                <p class="green" id="cad-confirm-animal"></p>
+              </div>
+
+              <!-- Data e Hora -->
+              <div class="receipt-cell receipt-cell-r">
+                <div class="rcell-label">
+                  <div class="rcell-icon">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="4" width="18" height="18" rx="2"/>
+                      <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
+                      <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                  </div>
+                  <span>Data e Hora</span>
+                </div>
+                <p id="cad-confirm-data"></p>
+              </div>
+
+              <!-- Endereço da ONG -->
+              <div class="receipt-cell">
+                <div class="rcell-label">
+                  <div class="rcell-icon">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </div>
+                  <span>Endereço da ONG</span>
+                </div>
+                <p class="green">Rua Exemplo, 123 &ndash; Sede Principal</p>
+              </div>
+
+            </div><!-- /receipt-grid -->
+
+            <div class="receipt-notice">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10734F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 11 12 14 22 4"/>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+              Traga o animal com saúde em dia e documentos de vacinação, se disponíveis.
+            </div>
+          </div><!-- /receipt-card -->
+
+          <div class="confirmation-actions">
+            <button class="btn btn-primary" type="button" onclick="cadBaixarComprovante()">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Baixar Comprovante
+            </button>
+            <a class="btn btn-outline" href="index.html">Ir para o Início</a>
+          </div>
+
+          <p class="confirm-helper">
+            Precisa alterar algo?
+            <a href="#" onclick="cadVoltarAgenda(); return false;"><span>Voltar ao agendamento</span></a>
+          </p>
+
+        </section>
+
+      </main><!-- /main -->
+
+      <!-- ─── Rodapé ─────────────────────────────────────── -->
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-col">
+            <p class="footer-col-title large">ARCA</p>
+            <p class="footer-tagline">(Animais Resgatados, Cuidados e Acolhidos)</p>
+            <p class="footer-contact-label">CONTATO</p>
+            <p class="footer-contact-text">Entre em Contato pelo Telefone:<br>(27) 3291-2399</p>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-title">NAVEGAÇÃO</p>
+            <nav class="footer-nav">
+              <a href="index.html">Início</a>
+              <a href="adocao.html">Adoção</a>
+              <a href="favoritos.html">Favoritos</a>
+              <a href="cadastro-animal.html">Doe um animal</a>
+              <a href="castracao.html">Castração</a>
+            </nav>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-title">SIGA A ARCA</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24">
+                  <defs><linearGradient id="ig" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FD5949"/><stop offset="45%" stop-color="#D6249F"/><stop offset="100%" stop-color="#285AEB"/></linearGradient></defs>
+                  <rect width="24" height="24" rx="6" fill="url(#ig)"/>
+                  <circle cx="12" cy="12" r="4.2" fill="none" stroke="#fff" stroke-width="1.6"/>
+                  <circle cx="17.3" cy="6.7" r="1.1" fill="#fff"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24">
+                  <rect width="24" height="24" rx="5" fill="#1877F2"/>
+                  <path d="M13.2 19v-6.3h2l.3-2.4h-2.3v-1.5c0-.7.2-1.1 1.1-1.1H15.5V5.6C15.2 5.6 14.4 5.5 13.5 5.5c-1.8 0-3 1.1-3 3.2v1.6H8.5v2.4H10.5V19h2.7z" fill="#fff"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+  <button class="btt-btn" id="btt-btn" aria-label="Voltar ao topo" title="Voltar ao topo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    <span>TOP</span>
+  </button>
+
+
+    </div><!-- /page -->
+
+    <script src="js/animals.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js?v=2"></script>
+    <script src="js/cadastro.js"></script>
+  </body>
+</html>

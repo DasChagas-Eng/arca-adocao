@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARCA | Confirmação</title>
+    <link rel="stylesheet" href="css/style.css?v=8" />
+  </head>
+  <body>
+    <div class="page">
+      <main class="confirmation" data-confirmation-page>
+        <div class="checkmark">
+          <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h1>Agendamento Confirmado!</h1>
+        <p>Sua visita foi agendada com sucesso. Mal podemos esperar para você conhecer o seu novo amigo.</p>
+        <div class="receipt-card">
+          <div class="receipt-grid">
+            <div class="receipt-cell receipt-cell-br">
+              <div class="rcell-label">
+                <div class="rcell-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2.5" stroke-linecap="round"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></svg></div>
+                <span>Protocolo</span>
+              </div>
+              <p data-protocol></p>
+            </div>
+            <div class="receipt-cell receipt-cell-b">
+              <div class="rcell-label">
+                <div class="rcell-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="#6B7280"><path d="M4.5 9.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm15 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm-6 6.5a2.5 2.5 0 0 0-4 2v1h4v-1a2.45 2.45 0 0 0 0-.5zM18 14.5a2.5 2.5 0 0 1 4 2v1h-4v-1a2.45 2.45 0 0 1 0-.5zM12 13c-2.2 0-4 1.8-4 4v1h8v-1c0-2.2-1.8-4-4-4z"/></svg></div>
+                <span>Animal</span>
+              </div>
+              <p class="green" data-confirm-animal></p>
+            </div>
+            <div class="receipt-cell receipt-cell-r">
+              <div class="rcell-label">
+                <div class="rcell-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+                <span>Data/Hora</span>
+              </div>
+              <p data-confirm-date></p>
+            </div>
+            <div class="receipt-cell">
+              <div class="rcell-label">
+                <div class="rcell-icon"><svg width="10" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <span>Endereço da ONG</span>
+              </div>
+              <p class="green" data-confirm-address></p>
+            </div>
+          </div>
+          <div class="receipt-notice">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10734F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            Lembre-se de comparecer com documentos. Confirme pelo (27) 3291-2399.
+          </div>
+        </div>
+        <div class="confirmation-actions">
+          <a class="btn btn-primary" href="#" data-download-proof>
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Baixar Comprovante
+          </a>
+          <a class="btn btn-outline" href="index.html">Fechar</a>
+        </div>
+        <p class="confirm-helper">Precisa alterar algo? <a href="javascript:history.back()"><span>Clique aqui</span></a></p>
+      </main>
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-col">
+            <p class="footer-col-title large">ARCA</p>
+            <p class="footer-tagline">(Animais Resgatados, Cuidados e Acolhidos)</p>
+            <p class="footer-contact-label">CONTATO</p>
+            <p class="footer-contact-text">Entre em Contato pelo Telefone:<br>(27) 3291-2399</p>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-title">NAVEGAÇÃO</p>
+            <nav class="footer-nav">
+              <a href="index.html">Início</a>
+              <a href="adocao.html">Adoção</a>
+              <a href="favoritos.html">Favoritos</a>
+              <a href="cadastro-animal.html">Doe um animal</a>
+              <a href="castracao.html">Castração</a>
+
+            </nav>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-title">SIGA A ARCA</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"><defs><linearGradient id="ig" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FD5949"/><stop offset="45%" stop-color="#D6249F"/><stop offset="100%" stop-color="#285AEB"/></linearGradient></defs><rect width="24" height="24" rx="6" fill="url(#ig)"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="#fff"/></svg>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#1877F2"/><path d="M13.2 19v-6.3h2l.3-2.4h-2.3v-1.5c0-.7.2-1.1 1.1-1.1H15.5V5.6C15.2 5.6 14.4 5.5 13.5 5.5c-1.8 0-3 1.1-3 3.2v1.6H8.5v2.4H10.5V19h2.7z" fill="#fff"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+  <button class="btt-btn" id="btt-btn" aria-label="Voltar ao topo" title="Voltar ao topo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    <span>TOP</span>
+  </button>
+    </div>
+    <script src="js/animals.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

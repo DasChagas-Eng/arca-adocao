@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 430">
+  <rect width="500" height="430" fill="#fff"/>
+  <g fill="none" stroke="#000" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="250" cy="172" r="58"/>
+    <path d="M192 172h116M250 114v116M211 136c26 21 42 72 0 72M289 136c-26 21-42 72 0 72"/>
+    <g>
+      <circle cx="250" cy="35" r="16"/>
+      <path d="M250 52v44M227 79l23 17 23-17"/>
+    </g>
+    <g transform="rotate(45 250 172)">
+      <circle cx="250" cy="35" r="16"/>
+      <path d="M250 52v44M227 79l23 17 23-17"/>
+    </g>
+    <g transform="rotate(90 250 172)">
+      <circle cx="250" cy="35" r="16"/>
+      <path d="M250 52v44M227 79l23 17 23-17"/>
+    </g>
+    <g transform="rotate(135 250 172)">
+      <circle cx="250" cy="35" r="16"/>
+      <path d="M250 52v44M227 79l23 17 23-17"/>
+    </g>
+    <g transform="rotate(180 250 172)">
+      <circle cx="250" cy="35" r="16"/>
+      <path d="M250 52v44M227 79l23 17 23-17"/>
+    </g>
+    <g transform="rotate(225 250 172)">
+      <circle cx="250" cy="35" r="16"/>
+      <path d="M250 52v44M227 79l23 17 23-17"/>
+    </g>
+    <g transform="rotate(270 250 172)">
+      <circle cx="250" cy="35" r="16"/>
+      <path d="M250 52v44M227 79l23 17 23-17"/>
+    </g>
+    <g transform="rotate(315 250 172)">
+      <circle cx="250" cy="35" r="16"/>
+      <path d="M250 52v44M227 79l23 17 23-17"/>
+    </g>
+  </g>
+  <text x="250" y="380" text-anchor="middle" font-family="Comic Sans MS, Segoe Print, cursive" font-size="46" fill="#222">CÃES ONG</text>
+</svg>

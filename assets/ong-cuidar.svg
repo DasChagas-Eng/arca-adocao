@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 430">
+  <rect width="500" height="430" fill="#fff"/>
+  <circle cx="250" cy="210" r="178" fill="#dff3ff"/>
+  <defs>
+    <path id="arcText" d="M102 183C132 76 368 76 398 183"/>
+  </defs>
+  <text font-family="Poppins, Arial, sans-serif" font-size="44" font-weight="800" fill="#2032c5" stroke="#3e56dc" stroke-width="1.5">
+    <textPath href="#arcText" startOffset="50%" text-anchor="middle">ONG CUIDAR</textPath>
+  </text>
+  <g stroke="#111" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="250" cy="233" r="62" fill="#477ad4"/>
+    <path d="M197 211c22 8 36-11 50-3 14 9 7 28 25 35 14 5 26-6 38-2" fill="none"/>
+    <path d="M223 276c14-22 29-18 43-25 15-7 15-22 29-28" fill="none"/>
+    <path d="M217 189c-4 21-21 20-27 38" fill="none"/>
+    <path d="M200 169l70-51c13-9 32-7 44 4l27 25-40 31-37-21-45 31z" fill="#ffd9ab"/>
+    <path d="M339 147l45-25 24 44-47 27z" fill="#79c98d"/>
+    <path d="M300 178c-15 22-40 29-66 21" fill="none"/>
+    <path d="M301 297l-70 51c-13 9-32 7-44-4l-27-25 40-31 37 21 45-31z" fill="#ffd9ab"/>
+    <path d="M160 319l-45 25-24-44 47-27z" fill="#ff7b57"/>
+    <path d="M199 288c15-22 40-29 66-21" fill="none"/>
+  </g>
+</svg>
